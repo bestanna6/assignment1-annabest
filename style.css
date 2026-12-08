@@ -7,27 +7,28 @@
 
 body {
     margin: 0;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Roboto', sans-serif;
     line-height: 1.7;
-    background-color: #171a19;
-    color: #f5f5f5;
+    background-color: #171717;
+    color: #eeeeee;
 }
 
 /* HEADER */
 
 header {
-    background-color: #101211;
+    background-color: #101010;
     color: white;
     text-align: center;
     padding: 25px 20px 15px;
 }
 
 header h1 {
-    font-family: 'Oswald', sans-serif;
-    font-size: 38px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
     letter-spacing: 3px;
     margin: 0;
-    color: #b5ff35;
+    color: #A6FF00;
 }
 
 header p {
@@ -45,24 +46,24 @@ nav {
     align-items: center;
     gap: 35px;
     padding: 15px;
-    background-color: #242927;
+    background-color: #303030;
     position: sticky;
     top: 0;
     z-index: 1000;
-    border-bottom: 2px solid #b5ff35;
+    border-bottom: 2px solid #A6FF00;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    font-weight: 600;
+    font-weight: 700;
     padding: 8px 15px;
     transition: 0.3s;
 }
 
 nav a:hover,
 nav a.active {
-    color: #b5ff35;
+    color: #A6FF00;
 }
 
 /* MAIN CONTENT */
@@ -81,16 +82,19 @@ section {
     margin-bottom: 40px;
 }
 
+h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+}
+
 h2 {
-    font-family: 'Oswald', sans-serif;
     font-size: 32px;
-    letter-spacing: 1px;
-    color: #b5ff35;
+    color: #A6FF00;
     margin-bottom: 15px;
 }
 
 .small-heading {
-    color: #b5ff35;
+    color: #A6FF00;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -117,7 +121,7 @@ h2 {
 }
 
 .hero-content p {
-    color: #d0d0d0;
+    color: #cccccc;
 }
 
 .hero-image {
@@ -129,23 +133,24 @@ h2 {
     max-width: 550px;
     border-radius: 12px;
     display: block;
-    box-shadow: 0 5px 20px rgba(181, 255, 53, 0.15);
+    border: 2px solid #A6FF00;
+    box-shadow: 0 5px 20px rgba(166, 255, 0, 0.15);
 }
 
 /* BUTTONS */
 
 .main-button {
     display: inline-block;
-    background-color: #b5ff35;
-    color: #171a19;
+    background-color: #A6FF00;
+    color: #171717;
     text-decoration: none;
     border: none;
     padding: 13px 25px;
     margin-top: 15px;
     border-radius: 5px;
-    font-family: 'Poppins', sans-serif;
-    font-size: 14px;
-    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
     letter-spacing: 1px;
     cursor: pointer;
     transition: 0.3s;
@@ -162,12 +167,13 @@ h2 {
     text-align: center;
     max-width: 850px;
     padding: 30px;
-    background-color: #242927;
+    background-color: #303030;
     border-radius: 10px;
+    border: 1px solid #454545;
 }
 
 .welcome-section p:not(.small-heading) {
-    color: #d0d0d0;
+    color: #cccccc;
 }
 
 /* FEATURE CARDS */
@@ -182,21 +188,21 @@ h2 {
 
 .feature-card {
     flex: 1;
-    background-color: #242927;
+    background-color: #303030;
     padding: 25px;
     border-radius: 10px;
-    border-bottom: 3px solid #b5ff35;
+    border-bottom: 4px solid #A6FF00;
     transition: 0.3s;
 }
 
 .feature-card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(166, 255, 0, 0.12);
 }
 
 .feature-card h3 {
-    font-family: 'Oswald', sans-serif;
-    color: #b5ff35;
-    font-size: 22px;
+    color: #A6FF00;
+    font-size: 21px;
 }
 
 .feature-card p {
@@ -207,12 +213,13 @@ h2 {
 
 .home-cta {
     text-align: center;
-    background-color: #242927;
+    background-color: #303030;
     padding: 35px;
     border-radius: 10px;
+    border: 1px solid #454545;
 }
 
-/* ABOUT AND CONTACT PAGE HEADINGS */
+/* PAGE HEADINGS */
 
 .page-heading {
     text-align: center;
@@ -226,14 +233,14 @@ h2 {
 /* INFORMATION SECTIONS */
 
 .info-section {
-    background-color: #242927;
+    background-color: #303030;
     padding: 30px;
     border-radius: 10px;
-    border-left: 4px solid #b5ff35;
+    border-left: 4px solid #A6FF00;
 }
 
 .info-section p {
-    color: #d0d0d0;
+    color: #cccccc;
 }
 
 /* FAQ SECTION */
@@ -255,15 +262,15 @@ h2 {
 .faq-question {
     width: 100%;
     padding: 17px 20px;
-    background-color: #242927;
+    background-color: #303030;
     color: white;
-    border: 1px solid #3b423e;
-    border-left: 4px solid #b5ff35;
+    border: 1px solid #454545;
+    border-left: 4px solid #A6FF00;
     border-radius: 5px;
     text-align: left;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Roboto', sans-serif;
     font-size: 15px;
-    font-weight: 600;
+    font-weight: 700;
     cursor: pointer;
     display: flex;
     justify-content: space-between;
@@ -272,24 +279,22 @@ h2 {
 }
 
 .faq-question span {
-    color: #b5ff35;
+    color: #A6FF00;
     font-size: 22px;
 }
 
 .faq-question:hover {
-    background-color: #343c37;
+    background-color: #414141;
 }
 
 .faq-answer {
     display: none;
     padding: 18px;
-    background-color: #303632;
-    color: #dddddd;
+    background-color: #414141;
+    color: #eeeeee;
     text-align: left;
     border-radius: 0 0 5px 5px;
 }
-
-/* SHOW FAQ ANSWER */
 
 .faq-answer.show {
     display: block;
@@ -305,17 +310,16 @@ h2 {
 
 .contact-card {
     flex: 1;
-    background-color: #242927;
+    background-color: #303030;
     padding: 25px;
     text-align: center;
     border-radius: 10px;
-    border-bottom: 3px solid #b5ff35;
+    border-bottom: 4px solid #A6FF00;
 }
 
 .contact-card h3 {
-    font-family: 'Oswald', sans-serif;
-    color: #b5ff35;
-    font-size: 23px;
+    color: #A6FF00;
+    font-size: 22px;
 }
 
 .contact-card a {
@@ -324,14 +328,14 @@ h2 {
 }
 
 .contact-card a:hover {
-    color: #b5ff35;
+    color: #A6FF00;
 }
 
 /* CONTACT FORM */
 
 .contact-form-section {
     max-width: 700px;
-    background-color: #242927;
+    background-color: #303030;
     padding: 30px;
     border-radius: 10px;
 }
@@ -348,7 +352,7 @@ h2 {
 }
 
 #contact-form label {
-    font-weight: 600;
+    font-weight: 700;
     margin-top: 10px;
 }
 
@@ -356,17 +360,17 @@ h2 {
 #contact-form textarea {
     width: 100%;
     padding: 13px;
-    border: 1px solid #555e58;
+    border: 1px solid #555555;
     border-radius: 5px;
-    background-color: #171a19;
+    background-color: #171717;
     color: white;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Roboto', sans-serif;
     font-size: 14px;
 }
 
 #contact-form input:focus,
 #contact-form textarea:focus {
-    outline: 2px solid #b5ff35;
+    outline: 2px solid #A6FF00;
 }
 
 #contact-form .main-button {
@@ -374,22 +378,22 @@ h2 {
 }
 
 .success-message {
-    color: #b5ff35 !important;
-    font-weight: 600;
+    color: #A6FF00 !important;
+    font-weight: 700;
 }
 
 /* FOOTER */
 
 footer {
-    background-color: #101211;
+    background-color: #101010;
     color: #cccccc;
     text-align: center;
     padding: 20px;
-    border-top: 2px solid #b5ff35;
+    border-top: 2px solid #A6FF00;
     font-size: 13px;
 }
 
-/* TABLET AND MOBILE RESPONSIVE DESIGN */
+/* TABLET RESPONSIVE DESIGN */
 
 @media screen and (max-width: 768px) {
 
@@ -433,6 +437,8 @@ footer {
     }
 
 }
+
+/* MOBILE RESPONSIVE DESIGN */
 
 @media screen and (max-width: 480px) {
 
