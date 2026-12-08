@@ -1,66 +1,107 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-<title>Contact - Workout Club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - My Workout Club</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
 <header>
-    <h1>Contact Us</h1>
-    <p>Have questions? Get in touch with our Workout Club!</p>
+    <h1>MY WORKOUT CLUB</h1>
+    <p>Stronger Every Day. Better Together.</p>
 </header>
 
 <nav>
     <a href="index.html">Home</a>
     <a href="about.html">About Us</a>
-    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="active">Contact</a>
 </nav>
 
 <main>
 
-    <section>
-        <h2>Get Involved</h2>
+    <section class="page-heading">
+        <p class="small-heading">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h2>CONTACT US</h2>
+        <p>Have questions? Get in touch with our Workout Club!</p>
+    </section>
+
+    <section class="info-section">
+        <h2>GET INVOLVED</h2>
         <p>
-            Ready to become part of our Workout Club? New members are always welcome! 
-            Join us for instructor-led classes, virtual workout plans, cardio and weight 
-            training, and other fitness activities. Whether you are just getting started 
-            or already have fitness experience, our club is a place to stay active, meet 
+            Ready to become part of our Workout Club? New members are always welcome!
+            Join us for instructor-led classes, virtual workout plans, cardio and weight
+            training, and other fitness activities. Whether you are just getting started
+            or already have fitness experience, our club is a place to stay active, meet
             new people, and work toward your goals.
-
         </p>
     </section>
 
-    <section>
-        <h2>Contact Information</h2>
+    <section class="contact-details">
+        <div class="contact-card">
+            <h3>EMAIL</h3>
+            <p><a href="mailto:workoutclub@gmail.com">workoutclub@gmail.com</a></p>
+        </div>
 
-        <h3>workoutclub@gmail.com</h3>
-        <p>
-        </p>
-
-        <h3>Location</h3>
-        <p>
-            West Side Gym
-        </p>
+        <div class="contact-card">
+            <h3>LOCATION</h3>
+            <p>West Side Gym</p>
+        </div>
     </section>
 
-    <section>
-        <h2>Questions?</h2>
+    <section class="contact-form-section">
+        <h2>HAVE QUESTIONS?</h2>
         <p>
-            Have a question about the Workout Club, our classes, or membership? We are happy to help! 
-            Reach out to us for more information about our workouts, activities, schedules, or how to 
-            get started. We look forward to hearing from you and helping you become part of our fitness community.
-
+            Send us a message! We are happy to answer questions about memberships,
+            classes, schedules, and getting started.
         </p>
+
+        <form id="contact-form">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+            <button type="submit" class="main-button">SEND MESSAGE</button>
+
+            <p id="form-message"></p>
+
+        </form>
     </section>
 
 </main>
 
 <footer>
-    <p>© 2026 My Workout Club</p>
+    <p>© 2026 My Workout Club | Stronger Every Day</p>
 </footer>
+
+<script>
+    const contactForm = document.getElementById("contact-form");
+
+    contactForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value;
+        const message = document.getElementById("form-message");
+
+        message.textContent = "Thank you, " + name + "! Your message has been received.";
+        message.classList.add("success-message");
+
+        contactForm.reset();
+
+    });
+</script>
 
 </body>
 </html>
