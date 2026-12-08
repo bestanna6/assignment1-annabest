@@ -1,30 +1,38 @@
 
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>About Us - Workout Club</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - My Workout Club</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
 <header>
-    <h1>About Our Workout Club</h1>
-    <p>Learn more about our club and our goals.</p>
+    <h1>MY WORKOUT CLUB</h1>
+    <p>Stronger Every Day. Better Together.</p>
 </header>
 
 <nav>
     <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
+    <a href="about.html" class="active">About Us</a>
     <a href="contact.html">Contact</a>
 </nav>
 
 <main>
 
-    <section>
-        <h2>Who We Are</h2>
+    <section class="page-heading">
+        <p class="small-heading">GET TO KNOW US</p>
+        <h2>ABOUT OUR WORKOUT CLUB</h2>
+        <p>Learn more about our club, our goals, and our fitness community.</p>
+    </section>
+
+    <section class="info-section">
+        <h2>WHO WE ARE</h2>
         <p>
             Our goal is to help members stay active, build healthy habits, and feel more confident
             in their fitness journey. Members can participate in a variety of instructor-led classes,
@@ -35,8 +43,8 @@
         </p>
     </section>
 
-    <section>
-        <h2>Our Goals</h2>
+    <section class="info-section">
+        <h2>OUR GOALS</h2>
         <p>
             Our club's goal is to help members stay active, improve their overall health, and build
             healthy habits. We want to create a positive and supportive environment where members can
@@ -44,8 +52,8 @@
         </p>
     </section>
 
-    <section>
-        <h2>Our Community</h2>
+    <section class="info-section">
+        <h2>OUR COMMUNITY</h2>
         <p>
             Our club provides members with opportunities to meet new people, participate in group workouts
             and fitness activities, and encourage each other along the way. We want to create a welcoming
@@ -54,10 +62,10 @@
         </p>
     </section>
 
-    <!-- FAQ SECTION -->
     <section class="faq-section">
 
-        <h2>Frequently Asked Questions</h2>
+        <p class="small-heading">NEED MORE INFORMATION?</p>
+        <h2>FREQUENTLY ASKED QUESTIONS</h2>
         <p>Click on a question below to see the answer.</p>
 
         <div class="faq-container">
@@ -156,15 +164,14 @@
 </main>
 
 <footer>
-    <p>© 2026 My Workout Club</p>
+    <p>© 2026 My Workout Club | Stronger Every Day</p>
 </footer>
-
-<!-- FAQ JavaScript -->
 
 <script>
     const questions = document.querySelectorAll(".faq-question");
 
     questions.forEach(function(question) {
+
         question.addEventListener("click", function() {
 
             const answer = this.nextElementSibling;
@@ -175,15 +182,21 @@
                 item.classList.remove("show");
             });
 
+            // Reset all plus signs
             document.querySelectorAll(".faq-question span").forEach(function(icon) {
                 icon.textContent = "+";
             });
 
-            // Open the clicked answer
+            // Open the selected answer
             if (!isOpen) {
                 answer.classList.add("show");
                 this.querySelector("span").textContent = "-";
             }
+
         });
+
     });
 </script>
+
+</body>
+</html>
