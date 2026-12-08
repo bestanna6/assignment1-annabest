@@ -8,34 +8,34 @@
 body {
     margin: 0;
     font-family: 'Roboto', sans-serif;
-    line-height: 1.7;
-    background-color: #171717;
-    color: #eeeeee;
+    line-height: 1.6;
+    background-color: #080808;
+    color: #E5E5E5;
 }
 
 /* HEADER */
 
 header {
-    background-color: #101010;
-    color: white;
+    background-color: #050505;
+    color: #39FF14;
     text-align: center;
-    padding: 25px 20px 15px;
+    padding: 30px 20px;
+    border-bottom: 2px solid #39FF14;
 }
 
 header h1 {
     font-family: 'Montserrat', sans-serif;
-    font-size: 36px;
+    font-size: 38px;
     font-weight: 800;
     letter-spacing: 3px;
     margin: 0;
-    color: #A6FF00;
+    text-shadow: 0 0 12px #39FF14;
 }
 
 header p {
-    margin: 5px 0;
-    color: #cccccc;
-    font-size: 14px;
-    letter-spacing: 1px;
+    color: #E5E5E5;
+    font-size: 16px;
+    margin-bottom: 0;
 }
 
 /* NAVIGATION BAR */
@@ -45,83 +45,77 @@ nav {
     justify-content: center;
     align-items: center;
     gap: 35px;
+    background-color: #292929;
     padding: 15px;
-    background-color: #303030;
     position: sticky;
     top: 0;
     z-index: 1000;
-    border-bottom: 2px solid #A6FF00;
+    border-bottom: 2px solid #39FF14;
+    box-shadow: 0 0 12px rgba(57, 255, 20, 0.25);
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    font-weight: 700;
-    padding: 8px 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
     transition: 0.3s;
 }
 
 nav a:hover,
 nav a.active {
-    color: #A6FF00;
+    color: #39FF14;
+    text-shadow: 0 0 8px #39FF14;
 }
 
 /* MAIN CONTENT */
 
 main {
-    min-height: 70vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 40px 20px;
-}
-
-section {
-    width: 100%;
+    width: 90%;
     max-width: 1100px;
-    margin-bottom: 40px;
-}
-
-h2, h3 {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 800;
+    margin: auto;
+    padding: 30px 0;
 }
 
 h2 {
-    font-size: 32px;
-    color: #A6FF00;
-    margin-bottom: 15px;
-}
-
-.small-heading {
-    color: #A6FF00;
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 2px;
+    font-family: 'Montserrat', sans-serif;
+    color: #39FF14;
+    font-weight: 800;
     text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(57, 255, 20, 0.5);
 }
 
-/* HOMEPAGE HERO SECTION */
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #39FF14;
+}
+
+p {
+    color: #E5E5E5;
+}
+
+/* HOME PAGE HERO SECTION */
 
 .hero {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 40px;
-    padding: 40px 0;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 35px 0;
 }
 
-.hero-content {
+.hero-text {
     flex: 1;
 }
 
-.hero-content h2 {
-    font-size: 48px;
-    line-height: 1.2;
+.hero-text h2 {
+    font-size: 32px;
 }
 
-.hero-content p {
-    color: #cccccc;
+.hero-text p {
+    font-size: 17px;
+    margin-bottom: 25px;
 }
 
 .hero-image {
@@ -130,270 +124,291 @@ h2 {
 
 .hero-image img {
     width: 100%;
-    max-width: 550px;
-    border-radius: 12px;
+    max-width: 500px;
     display: block;
-    border: 2px solid #A6FF00;
-    box-shadow: 0 5px 20px rgba(166, 255, 0, 0.15);
+    margin: auto;
+    border-radius: 12px;
+    border: 3px solid #39FF14;
+    box-shadow: 0 0 18px rgba(57, 255, 20, 0.35);
 }
 
 /* BUTTONS */
 
-.main-button {
+.button {
     display: inline-block;
-    background-color: #A6FF00;
-    color: #171717;
+    background-color: #39FF14;
+    color: #080808;
     text-decoration: none;
-    border: none;
-    padding: 13px 25px;
-    margin-top: 15px;
-    border-radius: 5px;
+    border: 2px solid #39FF14;
+    padding: 12px 25px;
+    border-radius: 6px;
     font-family: 'Montserrat', sans-serif;
-    font-size: 13px;
     font-weight: 800;
-    letter-spacing: 1px;
     cursor: pointer;
     transition: 0.3s;
 }
 
-.main-button:hover {
-    background-color: white;
-    transform: translateY(-3px);
+.button:hover {
+    background-color: #080808;
+    color: #39FF14;
+    box-shadow: 0 0 15px #39FF14;
 }
 
 /* WELCOME SECTION */
 
-.welcome-section {
+.welcome {
     text-align: center;
-    max-width: 850px;
-    padding: 30px;
-    background-color: #303030;
+    padding: 35px 20px;
+    background-color: #202020;
     border-radius: 10px;
-    border: 1px solid #454545;
+    margin: 25px 0;
 }
 
-.welcome-section p:not(.small-heading) {
-    color: #cccccc;
+.welcome p {
+    max-width: 800px;
+    margin: auto;
 }
 
 /* FEATURE CARDS */
 
 .features {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.feature-container {
     display: flex;
     justify-content: center;
-    gap: 25px;
-    width: 100%;
-    max-width: 1100px;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
 }
 
 .feature-card {
     flex: 1;
-    background-color: #303030;
+    min-width: 220px;
+    background-color: #292929;
     padding: 25px;
+    border: 1px solid #555555;
     border-radius: 10px;
-    border-bottom: 4px solid #A6FF00;
     transition: 0.3s;
 }
 
 .feature-card:hover {
+    border-color: #39FF14;
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.4);
     transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(166, 255, 0, 0.12);
 }
 
-.feature-card h3 {
-    color: #A6FF00;
-    font-size: 21px;
-}
+/* CALL TO ACTION */
 
-.feature-card p {
-    color: #cccccc;
-}
-
-/* HOMEPAGE CALL TO ACTION */
-
-.home-cta {
+.call-to-action {
     text-align: center;
-    background-color: #303030;
-    padding: 35px;
+    background-color: #202020;
+    padding: 35px 20px;
+    margin: 30px 0;
     border-radius: 10px;
-    border: 1px solid #454545;
+    border: 1px solid #39FF14;
 }
 
-/* PAGE HEADINGS */
+.call-to-action p {
+    margin-bottom: 25px;
+}
+
+/* ABOUT AND CONTACT PAGE HEADINGS */
 
 .page-heading {
     text-align: center;
-    padding: 20px;
+    padding: 25px 10px;
 }
 
-.page-heading p:not(.small-heading) {
-    color: #cccccc;
+.page-heading h2 {
+    font-size: 32px;
 }
 
-/* INFORMATION SECTIONS */
+/* CONTENT SECTIONS */
 
-.info-section {
-    background-color: #303030;
-    padding: 30px;
+.content-section {
+    background-color: #202020;
+    padding: 25px;
+    margin: 20px 0;
     border-radius: 10px;
-    border-left: 4px solid #A6FF00;
+    border-left: 4px solid #39FF14;
 }
 
-.info-section p {
-    color: #cccccc;
+.content-section h2 {
+    margin-top: 0;
 }
 
 /* FAQ SECTION */
 
 .faq-section {
-    text-align: center;
-    max-width: 850px;
+    margin: 40px 0;
 }
 
-.faq-container {
-    width: 100%;
-    margin: 25px auto;
+.faq-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
 }
 
 .faq-item {
     margin-bottom: 12px;
+    background-color: #292929;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #555555;
 }
 
 .faq-question {
     width: 100%;
-    padding: 17px 20px;
-    background-color: #303030;
-    color: white;
-    border: 1px solid #454545;
-    border-left: 4px solid #A6FF00;
-    border-radius: 5px;
+    padding: 18px;
+    background-color: #292929;
+    color: #39FF14;
+    border: none;
     text-align: left;
-    font-family: 'Roboto', sans-serif;
-    font-size: 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
     font-weight: 700;
     cursor: pointer;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    transition: 0.3s;
-}
-
-.faq-question span {
-    color: #A6FF00;
-    font-size: 22px;
 }
 
 .faq-question:hover {
-    background-color: #414141;
+    background-color: #383838;
+}
+
+.faq-question span {
+    font-size: 22px;
+    color: #39FF14;
 }
 
 .faq-answer {
     display: none;
-    padding: 18px;
-    background-color: #414141;
-    color: #eeeeee;
-    text-align: left;
-    border-radius: 0 0 5px 5px;
+    padding: 5px 18px 15px;
+    background-color: #202020;
 }
 
 .faq-answer.show {
     display: block;
 }
 
-/* CONTACT INFORMATION */
+/* CONTACT PAGE */
 
-.contact-details {
+.contact-container {
     display: flex;
     justify-content: center;
-    gap: 25px;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 25px 0;
 }
 
 .contact-card {
     flex: 1;
-    background-color: #303030;
+    min-width: 230px;
+    background-color: #292929;
     padding: 25px;
-    text-align: center;
     border-radius: 10px;
-    border-bottom: 4px solid #A6FF00;
+    text-align: center;
+    border: 1px solid #555555;
 }
 
-.contact-card h3 {
-    color: #A6FF00;
-    font-size: 22px;
+.contact-card:hover {
+    border-color: #39FF14;
+    box-shadow: 0 0 12px rgba(57, 255, 20, 0.3);
 }
 
 .contact-card a {
-    color: white;
+    color: #39FF14;
     text-decoration: none;
 }
 
 .contact-card a:hover {
-    color: #A6FF00;
+    text-decoration: underline;
 }
 
 /* CONTACT FORM */
 
 .contact-form-section {
-    max-width: 700px;
-    background-color: #303030;
+    background-color: #202020;
     padding: 30px;
+    margin: 30px 0;
     border-radius: 10px;
 }
 
-.contact-form-section p {
-    color: #cccccc;
+.contact-form-section h2 {
+    text-align: center;
 }
 
-#contact-form {
-    display: flex;
-    flex-direction: column;
-    text-align: left;
-    gap: 10px;
+.contact-form-section > p {
+    text-align: center;
 }
 
-#contact-form label {
+form {
+    max-width: 600px;
+    margin: 25px auto 0;
+}
+
+label {
+    display: block;
+    color: #39FF14;
     font-weight: 700;
-    margin-top: 10px;
+    margin-top: 15px;
 }
 
-#contact-form input,
-#contact-form textarea {
+input,
+textarea {
     width: 100%;
-    padding: 13px;
+    padding: 12px;
+    margin-top: 5px;
     border: 1px solid #555555;
     border-radius: 5px;
-    background-color: #171717;
+    background-color: #080808;
     color: white;
     font-family: 'Roboto', sans-serif;
-    font-size: 14px;
+    font-size: 15px;
 }
 
-#contact-form input:focus,
-#contact-form textarea:focus {
-    outline: 2px solid #A6FF00;
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #39FF14;
+    box-shadow: 0 0 8px rgba(57, 255, 20, 0.4);
 }
 
-#contact-form .main-button {
-    align-self: flex-start;
+textarea {
+    resize: vertical;
+}
+
+form button {
+    margin-top: 20px;
 }
 
 .success-message {
-    color: #A6FF00 !important;
+    color: #39FF14 !important;
     font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
 }
 
 /* FOOTER */
 
 footer {
-    background-color: #101010;
-    color: #cccccc;
+    background-color: #050505;
+    color: #39FF14;
     text-align: center;
     padding: 20px;
-    border-top: 2px solid #A6FF00;
-    font-size: 13px;
+    margin-top: 30px;
+    border-top: 2px solid #39FF14;
 }
 
-/* TABLET RESPONSIVE DESIGN */
+footer p {
+    color: #E5E5E5;
+    margin: 0;
+}
+
+/* TABLET AND MOBILE RESPONSIVE DESIGN */
 
 @media screen and (max-width: 768px) {
 
@@ -402,13 +417,8 @@ footer {
     }
 
     nav {
-        gap: 10px;
-        padding: 12px 5px;
-    }
-
-    nav a {
-        padding: 8px;
-        font-size: 14px;
+        gap: 20px;
+        flex-wrap: wrap;
     }
 
     .hero {
@@ -416,70 +426,66 @@ footer {
         text-align: center;
     }
 
-    .hero-content h2 {
-        font-size: 36px;
+    .hero-text h2 {
+        font-size: 27px;
     }
 
     .hero-image img {
         max-width: 100%;
     }
 
-    .features {
+    .feature-container {
         flex-direction: column;
     }
 
-    .contact-details {
+    .contact-container {
         flex-direction: column;
-    }
-
-    h2 {
-        font-size: 27px;
     }
 
 }
 
-/* MOBILE RESPONSIVE DESIGN */
+/* SMALL PHONE SCREENS */
 
 @media screen and (max-width: 480px) {
 
     header h1 {
-        font-size: 25px;
-        letter-spacing: 2px;
+        font-size: 24px;
+        letter-spacing: 1px;
     }
 
     header p {
-        font-size: 11px;
+        font-size: 14px;
     }
 
     nav {
-        gap: 3px;
+        gap: 15px;
+        padding: 12px 5px;
     }
 
     nav a {
-        font-size: 12px;
-        padding: 8px;
+        font-size: 13px;
     }
 
     main {
-        padding: 25px 15px;
+        width: 92%;
     }
 
-    .hero-content h2 {
-        font-size: 30px;
+    h2 {
+        font-size: 22px;
     }
 
-    .info-section,
+    .hero-text h2 {
+        font-size: 24px;
+    }
+
+    .content-section,
     .contact-form-section {
         padding: 20px;
     }
 
     .faq-question {
-        font-size: 13px;
-        padding: 14px;
-    }
-
-    .welcome-section {
-        padding: 20px;
+        font-size: 14px;
+        padding: 15px;
     }
 
 }
